@@ -2292,11 +2292,7 @@ SCRIPTS = [
                   'fifty-six gigabytes built in, and a few big games take a real chunk of that, so a card is a '
                   'useful add-on gift. Just make sure it says Express. So before you add one to the cart, '
                   'remember that',
-        'footage_queries': [   'nintendo switch closeup',
-                               'handheld game console playing',
-                               'micro sd card closeup',
-                               'playing video games on couch',
-                               'christmas gift unwrapping'],
+        'footage_queries': ['micro sd card closeup', 'memory card in hand', 'christmas gift unwrapping', 'family on couch at christmas', 'wrapping christmas gift'],
         'captions': [],
         'graphics': [   {   'type': 'versus',
                             'at': 'Regular',
