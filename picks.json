@@ -462,5 +462,95 @@
   "photo": "https://images.pexels.com/photos/33174697/pexels-photo-33174697.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   "photo_credit": "Andrey Matveev / Pexels",
   "photo_page": "https://www.pexels.com/photo/black-over-ear-headphones-on-wooden-background-33174697/"
+ },
+ "Qi2 magnetic power bank 10,000mAh": {
+  "name": "Qi2 magnetic power bank (10,000mAh)",
+  "slug": "qi2-magnetic-power-bank",
+  "note": "Snaps onto the back of a recent iPhone and charges at full wireless speed, so it's the one to get over the cheap 'MagSafe compatible' ones.",
+  "budget": 50,
+  "gift": true,
+  "photo": "https://images.pexels.com/photos/37475662/pexels-photo-37475662.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "photo_page": "https://www.pexels.com/photo/smartphone-charging-with-power-bank-on-wooden-surface-37475662/",
+  "photo_credit": "Eleonora Vokueva / Pexels"
+ },
+ "heated electric milk frother": {
+  "name": "Heated electric milk frother",
+  "slug": "heated-milk-frother",
+  "note": "Heats and froths in one jug, so a latte at home is one button instead of a microwave step.",
+  "budget": 50,
+  "gift": true,
+  "photo": "https://images.pexels.com/photos/8004624/pexels-photo-8004624.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "photo_page": "https://www.pexels.com/photo/a-person-holding-glass-measuring-cup-8004624/",
+  "photo_credit": "Darina Belonogova / Pexels"
+ },
+ "Amazon Fire HD 10 Kids tablet": {
+  "name": "Amazon Fire HD 10 Kids tablet",
+  "slug": "fire-hd-10-kids",
+  "note": "The thick case and two-year replace-if-broken promise are the reason to get the kids version; set a reminder to cancel the Kids+ renewal.",
+  "budget": 999,
+  "gift": true,
+  "photo": "https://images.pexels.com/photos/36764573/pexels-photo-36764573.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "photo_page": "https://www.pexels.com/photo/young-boy-enjoying-tablet-on-cozy-couch-36764573/",
+  "photo_credit": "Vitaly Gariev / Pexels"
+ },
+ "Philips Hue starter kit with Bridge": {
+  "name": "Philips Hue starter kit with Bridge",
+  "slug": "philips-hue-starter-bridge",
+  "note": "Comes with the Bridge, so the lights work from anywhere and you're not capped at ten bulbs later.",
+  "budget": 999,
+  "gift": true,
+  "photo": "https://images.pexels.com/photos/23459391/pexels-photo-23459391.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "photo_page": "https://www.pexels.com/photo/smart-home-devices-smartphone-remote-control-23459391/",
+  "photo_credit": "Jakub Zerdzicki / Pexels"
+ },
+ "Ember Mug 2 (10 oz)": {
+  "name": "Ember Mug 2, 10 oz",
+  "slug": "ember-mug-2-10oz",
+  "note": "Keeps coffee at one temperature for about 90 minutes, or all day on its coaster, which suits someone who sips at a desk.",
+  "budget": 999,
+  "gift": true,
+  "photo": "https://images.pexels.com/photos/8424478/pexels-photo-8424478.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "photo_page": "https://www.pexels.com/photo/a-mug-beside-a-laptop-8424478/",
+  "photo_credit": "Pavel Danilyuk / Pexels"
+ },
+ "Oral-B Pro 1000 electric toothbrush": {
+  "name": "Oral-B Pro 1000 electric toothbrush",
+  "slug": "oral-b-pro-1000",
+  "note": "Has the two features worth paying for, a two-minute timer and a pressure sensor, without the app and extras of the pricey models.",
+  "budget": 50,
+  "gift": true,
+  "photo": "https://images.pexels.com/photos/33215341/pexels-photo-33215341.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "photo_page": "https://www.pexels.com/photo/black-electric-toothbrush-on-concrete-surface-33215341/",
+  "photo_credit": "Andrey Matveev / Pexels"
+ },
+ "Audio-Technica AT-LP60X turntable": {
+  "name": "Audio-Technica AT-LP60X turntable",
+  "slug": "audio-technica-at-lp60x",
+  "note": "The preamp is built in, so it plugs straight into powered speakers; easier on records than a suitcase player.",
+  "budget": 999,
+  "gift": true,
+  "photo": "https://images.pexels.com/photos/4200747/pexels-photo-4200747.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "photo_page": "https://www.pexels.com/photo/retro-turntable-playing-vinyl-disc-in-living-room-4200747/",
+  "photo_credit": "Matthias Groeneveld / Pexels"
+ },
+ "folding phone stand": {
+  "name": "Folding phone stand",
+  "slug": "folding-phone-stand",
+  "note": "Works with any phone, folds flat, and gets used every day for video calls and recipes.",
+  "budget": 25,
+  "gift": true,
+  "photo": "https://images.pexels.com/photos/6373083/pexels-photo-6373083.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "photo_page": "https://www.pexels.com/photo/a-smartphone-beside-the-books-6373083/",
+  "photo_credit": "KATRIN  BOLOVTSOVA / Pexels"
+ },
+ "dual-port USB-C PD car charger": {
+  "name": "Dual-port USB-C car charger (PD)",
+  "slug": "usb-c-pd-car-charger",
+  "note": "Look for USB-C PD and a real watt number; this kind fast-charges a phone instead of barely keeping up with maps.",
+  "budget": 25,
+  "gift": true,
+  "photo": "https://images.pexels.com/photos/36169956/pexels-photo-36169956.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "photo_page": "https://www.pexels.com/photo/smartphone-navigation-in-car-interior-36169956/",
+  "photo_credit": "Alicia Christin Gerald / Pexels"
  }
 }
