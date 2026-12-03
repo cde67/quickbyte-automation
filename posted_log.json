@@ -67,7 +67,8 @@
     "fake_deal_sites",
     "countdown_kindle_ads",
     "countdown_wireless_thermometer",
-    "secret_santa_under_25"
+    "secret_santa_under_25",
+    "secret_santa_by_type"
   ],
   "ig_posted": [
     "mechanical_keyboard_budget",
@@ -125,7 +126,8 @@
     "fake_deal_sites",
     "countdown_kindle_ads",
     "countdown_wireless_thermometer",
-    "secret_santa_under_25"
+    "secret_santa_under_25",
+    "secret_santa_by_type"
   ],
   "tiktok_exported": [
     "mechanical_keyboard_budget",
@@ -187,7 +189,8 @@
     "fake_deal_sites",
     "countdown_kindle_ads",
     "countdown_wireless_thermometer",
-    "secret_santa_under_25"
+    "secret_santa_under_25",
+    "secret_santa_by_type"
   ],
   "tiktok_posted": [
     "usb_c_lightning_why",
@@ -249,7 +252,8 @@
     "bf_stand_mixer_quarts",
     "countdown_kindle_ads",
     "countdown_wireless_thermometer",
-    "secret_santa_under_25"
+    "secret_santa_under_25",
+    "secret_santa_by_type"
   ],
   "posted_dates": {
     "tech_gifts_under_30": "2026-10-19",
@@ -306,7 +310,8 @@
     "fake_deal_sites": "2026-11-30",
     "countdown_kindle_ads": "2026-12-01",
     "countdown_wireless_thermometer": "2026-12-02",
-    "secret_santa_under_25": "2026-12-02"
+    "secret_santa_under_25": "2026-12-02",
+    "secret_santa_by_type": "2026-12-03"
   },
   "yt_comments": {
     "turkey_probe_thermometer": "Ugw2ztf1EaM-IZcu5lt4AaABAg",
@@ -322,6 +327,7 @@
     "ps5_digital_or_disc": "Ugx-KOCY7L5_xwEbCER4AaABAg",
     "bf_stand_mixer_quarts": "Ugz2FqnbXBBzLXCMSk94AaABAg",
     "countdown_kindle_ads": "Ugzj6i7Cjvs9eV4rpDN4AaABAg",
-    "countdown_wireless_thermometer": "UgzYDDVMbrBF1BtJj8t4AaABAg"
+    "countdown_wireless_thermometer": "UgzYDDVMbrBF1BtJj8t4AaABAg",
+    "secret_santa_under_25": "UgyxSNqUMFixs0jzwJZ4AaABAg"
   }
 }
