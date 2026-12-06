@@ -71,7 +71,8 @@
     "secret_santa_by_type",
     "countdown_portable_ssd",
     "smart_bird_feeder_gift_of_week",
-    "countdown_instant_camera"
+    "countdown_instant_camera",
+    "countdown_video_doorbell"
   ],
   "ig_posted": [
     "mechanical_keyboard_budget",
@@ -132,7 +133,8 @@
     "secret_santa_under_25",
     "secret_santa_by_type",
     "countdown_portable_ssd",
-    "countdown_instant_camera"
+    "countdown_instant_camera",
+    "countdown_video_doorbell"
   ],
   "tiktok_exported": [
     "mechanical_keyboard_budget",
@@ -198,7 +200,8 @@
     "secret_santa_by_type",
     "countdown_portable_ssd",
     "smart_bird_feeder_gift_of_week",
-    "countdown_instant_camera"
+    "countdown_instant_camera",
+    "countdown_video_doorbell"
   ],
   "tiktok_posted": [
     "usb_c_lightning_why",
@@ -264,7 +267,8 @@
     "secret_santa_by_type",
     "countdown_portable_ssd",
     "countdown_instant_camera",
-    "smart_bird_feeder_gift_of_week"
+    "smart_bird_feeder_gift_of_week",
+    "countdown_video_doorbell"
   ],
   "posted_dates": {
     "tech_gifts_under_30": "2026-10-19",
@@ -325,7 +329,8 @@
     "secret_santa_by_type": "2026-12-03",
     "countdown_portable_ssd": "2026-12-04",
     "smart_bird_feeder_gift_of_week": "2026-12-04",
-    "countdown_instant_camera": "2026-12-05"
+    "countdown_instant_camera": "2026-12-05",
+    "countdown_video_doorbell": "2026-12-06"
   },
   "yt_comments": {
     "turkey_probe_thermometer": "Ugw2ztf1EaM-IZcu5lt4AaABAg",
@@ -345,6 +350,7 @@
     "secret_santa_under_25": "UgyxSNqUMFixs0jzwJZ4AaABAg",
     "secret_santa_by_type": "UgyqjQ7CpFV93c_PIvZ4AaABAg",
     "countdown_portable_ssd": "UgwgjQkWTCV7X3VrqWh4AaABAg",
-    "smart_bird_feeder_gift_of_week": "UgyW1JnLxNyD6Zg1mzR4AaABAg"
+    "smart_bird_feeder_gift_of_week": "UgyW1JnLxNyD6Zg1mzR4AaABAg",
+    "countdown_instant_camera": "UgzWLlhqfuvjyO3O0Pd4AaABAg"
   }
 }
