@@ -559,5 +559,29 @@
     "note": "Lets a Keurig brew whatever ground coffee you already buy, which costs about half as much per cup as pods.",
     "budget": 25,
     "gift": true
+  },
+  "portable induction cooktop": {
+    "name": "Portable induction cooktop (single burner)",
+    "slug": "portable-induction-cooktop",
+    "note": "Plugs into a normal outlet and boils water fast. Do the fridge-magnet test on your pans first.",
+    "price": "$50-100",
+    "budget": 100,
+    "gift": true
+  },
+  "thermal carafe coffee maker": {
+    "name": "Thermal carafe drip coffee maker",
+    "slug": "thermal-carafe-coffee-maker",
+    "note": "No hot plate under the pot, so the coffee stays hot without going bitter by the second hour.",
+    "price": "$60-150",
+    "budget": 999,
+    "gift": true
+  },
+  "rechargeable hand warmer": {
+    "name": "Rechargeable USB-C hand warmer",
+    "slug": "rechargeable-hand-warmer",
+    "note": "Replaces the throwaway heat packets. Check how many hours it lasts on high, not just low.",
+    "price": "$20-35",
+    "budget": 50,
+    "gift": true
   }
 }
