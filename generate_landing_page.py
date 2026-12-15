@@ -110,9 +110,29 @@ def pick_slug(key, meta=None):
     return meta.get("slug") or _slugify(meta.get("name") or key)
 
 
-def pick_url(key):
-    """Deep link straight to a product's card on the landing page."""
-    return f"{SITE_URL}/#pick-{pick_slug(key)}"
+def pick_url(key, src=None):
+    """Deep link straight to a product's card on the landing page. `src`
+    ("yt", "ig", "tt") marks which platform the visitor came from, so the
+    page can use that platform's Amazon tracking ID (see tracking_ids.json)."""
+    q = f"?s={src}" if src else ""
+    return f"{SITE_URL}/{q}#pick-{pick_slug(key)}"
+
+
+def _tracking_script():
+    """Per-platform Amazon tracking IDs (tracking_ids.json, e.g. {"yt":
+    "quickbyte-yt-20"}). Visitors arriving with ?s=yt get that ID on every
+    Amazon link, so Associates reports show which platform earns. Links stay
+    plain amazon.com URLs; only the tag value changes. Inert (no script at
+    all) until at least one ID is filled in."""
+    ids = {k: v.strip() for k, v in _load_json("tracking_ids.json", {}).items()
+           if k in ("yt", "ig", "tt") and isinstance(v, str) and re.fullmatch(r"[a-z0-9-]{3,40}-2[0-9]", v.strip())}
+    if not ids:
+        return ""
+    return ("<script>(function(){var m=" + json.dumps(ids) + ",s=new URLSearchParams(location.search).get('s');"
+            "try{if(s&&m[s])sessionStorage.setItem('qbs',s);else s=sessionStorage.getItem('qbs');}catch(e){}"
+            "var t=s&&m[s];if(!t)return;document.querySelectorAll('a[href*=\"amazon.com\"]').forEach(function(a){"
+            "try{var u=new URL(a.href);if(u.searchParams.has('tag')){u.searchParams.set('tag',t);a.href=u.toString();}}catch(e){}});"
+            "})();</script>\n")
 
 
 def pick_name(key):
@@ -498,7 +518,10 @@ def build_page(today=None):
     then the live videos (newest first)."""
     today = today or datetime.date.today()
     env = load_env()
-    tag = env.get("AMAZON_ASSOCIATE_TAG", "").strip() or "PLACEHOLDER-20"
+    tag = env.get("AMAZON_ASSOCIATE_TAG", "").strip()
+    if not re.fullmatch(r"[a-z0-9-]{3,40}-2[0-9]", tag):
+        # an untagged shop page earns nothing - refuse rather than publish it
+        raise RuntimeError("AMAZON_ASSOCIATE_TAG missing or malformed in .env - shop page not rebuilt")
     meta = _load_json("picks.json", {})
     posted_log = _load_json("posted_log.json", {})
     posted = posted_log.get("posted_slugs", [])
@@ -630,7 +653,7 @@ def build_page(today=None):
 </div>
 <footer>{SITE_NAME} &middot; {HANDLE}<br>{ASSOCIATE_STATEMENT} Amazon and the Amazon logo are trademarks of
 Amazon.com, Inc. or its affiliates. <a href="privacy.html">Privacy</a></footer>
-</body>
+{_tracking_script()}</body>
 </html>
 """
     os.makedirs(DOCS_DIR, exist_ok=True)

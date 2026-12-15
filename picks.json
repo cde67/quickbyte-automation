@@ -583,5 +583,25 @@
     "price": "$20-35",
     "budget": 50,
     "gift": true
+  },
+  "immersion blender": {
+    "name": "Immersion (stick) blender",
+    "slug": "immersion-blender",
+    "note": "Purees soup right in the pot and rinses clean in seconds. Better than a big blender for small jobs.",
+    "budget": 50,
+    "gift": true,
+    "photo": "https://images.pexels.com/photos/6252751/pexels-photo-6252751.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "photo_credit": "Nataliya Vaitkevich / Pexels",
+    "photo_page": "https://www.pexels.com/photo/stainless-steel-spoon-beside-brown-and-white-ceramic-bowl-6252751/"
+  },
+  "Edifier R1280T powered bookshelf speakers": {
+    "name": "Edifier R1280T powered speakers",
+    "slug": "edifier-r1280t",
+    "note": "Amp built in, so a turntable with its own preamp plugs straight in. No receiver needed.",
+    "budget": 999,
+    "gift": true,
+    "photo": "https://images.pexels.com/photos/31155949/pexels-photo-31155949.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "photo_credit": "Việt Anh Nguyễn / Pexels",
+    "photo_page": "https://www.pexels.com/photo/cozy-vinyl-record-setup-with-speakers-and-flowers-31155949/"
   }
 }

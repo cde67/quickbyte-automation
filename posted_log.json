@@ -86,7 +86,8 @@
     "blender_or_food_processor",
     "countdown_smart_mug",
     "record_player_gift_of_week",
-    "countdown_electric_toothbrush"
+    "countdown_electric_toothbrush",
+    "immersion_vs_countertop_blender"
   ],
   "ig_posted": [
     "mechanical_keyboard_budget",
@@ -161,7 +162,14 @@
     "blender_or_food_processor",
     "countdown_smart_bulbs",
     "record_player_gift_of_week",
-    "countdown_electric_toothbrush"
+    "countdown_electric_toothbrush",
+    "espresso_machine_grinder",
+    "dad_3in1_charger_gift",
+    "smart_bird_feeder_gift_of_week",
+    "countdown_smart_mug",
+    "instant_read_thermometer",
+    "gifts_for_him_under_100",
+    "immersion_vs_countertop_blender"
   ],
   "tiktok_exported": [
     "mechanical_keyboard_budget",
@@ -242,7 +250,8 @@
     "countdown_smart_mug",
     "record_player_gift_of_week",
     "countdown_smart_bulbs",
-    "countdown_electric_toothbrush"
+    "countdown_electric_toothbrush",
+    "immersion_vs_countertop_blender"
   ],
   "tiktok_posted": [
     "usb_c_lightning_why",
@@ -323,7 +332,8 @@
     "blender_or_food_processor",
     "record_player_gift_of_week",
     "countdown_electric_toothbrush",
-    "countdown_smart_mug"
+    "countdown_smart_mug",
+    "immersion_vs_countertop_blender"
   ],
   "posted_dates": {
     "tech_gifts_under_30": "2026-10-19",
@@ -399,7 +409,8 @@
     "blender_or_food_processor": "2026-12-12",
     "countdown_smart_mug": "2026-12-13",
     "record_player_gift_of_week": "2026-12-13",
-    "countdown_electric_toothbrush": "2026-12-14"
+    "countdown_electric_toothbrush": "2026-12-14",
+    "immersion_vs_countertop_blender": "2026-12-14"
   },
   "yt_comments": {
     "turkey_probe_thermometer": "Ugw2ztf1EaM-IZcu5lt4AaABAg",
@@ -432,6 +443,22 @@
     "countdown_smart_bulbs": "UgxGR1Z3AXeP65yWjpR4AaABAg",
     "blender_or_food_processor": "UgwqC5h-kmKJ4HB67CV4AaABAg",
     "countdown_smart_mug": "UgyJOtza1NwnyRwBs5x4AaABAg",
-    "record_player_gift_of_week": "Ugw4wE1hYoIGLUvoQ0t4AaABAg"
+    "record_player_gift_of_week": "Ugw4wE1hYoIGLUvoQ0t4AaABAg",
+    "countdown_electric_toothbrush": "UgykMFQGH2BEXS-ByJl4AaABAg"
+  },
+  "ig_media": {
+    "instant_read_thermometer": "18116782786880289",
+    "gifts_for_him_under_100": "17984264217149030",
+    "immersion_vs_countertop_blender": "18111243257360728"
+  },
+  "posted_at": {
+    "immersion_vs_countertop_blender": "2026-12-14T23:25:31"
+  },
+  "yt_ids": {
+    "immersion_vs_countertop_blender": "kuqbQScyqzo"
+  },
+  "tiktok_pending": {},
+  "tiktok_buffer_ids": {
+    "immersion_vs_countertop_blender": "6b20c17d68aa17b8659a5d22"
   }
 }
