@@ -95,7 +95,8 @@
     "record_player_tracking_force",
     "has_everything_rebuy_fixes",
     "has_everything_gifts_to_skip",
-    "gift_of_week_hand_warmer"
+    "gift_of_week_hand_warmer",
+    "has_everything_check_phone"
   ],
   "ig_posted": [
     "mechanical_keyboard_budget",
@@ -275,7 +276,8 @@
     "record_player_tracking_force",
     "has_everything_rebuy_fixes",
     "has_everything_gifts_to_skip",
-    "gift_of_week_hand_warmer"
+    "gift_of_week_hand_warmer",
+    "has_everything_check_phone"
   ],
   "tiktok_posted": [
     "usb_c_lightning_why",
@@ -365,7 +367,8 @@
     "record_player_tracking_force",
     "has_everything_rebuy_fixes",
     "has_everything_gifts_to_skip",
-    "gift_of_week_hand_warmer"
+    "gift_of_week_hand_warmer",
+    "has_everything_check_phone"
   ],
   "posted_dates": {
     "tech_gifts_under_30": "2026-10-19",
@@ -450,7 +453,8 @@
     "record_player_tracking_force": "2026-12-17",
     "has_everything_rebuy_fixes": "2026-12-18",
     "has_everything_gifts_to_skip": "2026-12-18",
-    "gift_of_week_hand_warmer": "2026-12-19"
+    "gift_of_week_hand_warmer": "2026-12-19",
+    "has_everything_check_phone": "2026-12-19"
   },
   "yt_comments": {
     "turkey_probe_thermometer": "Ugw2ztf1EaM-IZcu5lt4AaABAg",
@@ -487,7 +491,8 @@
     "countdown_electric_toothbrush": "UgykMFQGH2BEXS-ByJl4AaABAg",
     "immersion_vs_countertop_blender": "UgxEf26QDgNPasVGJTR4AaABAg",
     "record_player_speakers_powered": "UgxhokQPw4Xv7WIaEkl4AaABAg",
-    "has_everything_upgrades_under_30": "UgzHgVf7b7_mfuUo9iF4AaABAg"
+    "has_everything_upgrades_under_30": "UgzHgVf7b7_mfuUo9iF4AaABAg",
+    "gift_of_week_hand_warmer": "UgyB5UIeinzKhj3raIJ4AaABAg"
   },
   "ig_media": {
     "instant_read_thermometer": "18116782786880289",
@@ -511,7 +516,8 @@
     "record_player_tracking_force": "2026-12-17T20:09:13",
     "has_everything_rebuy_fixes": "2026-12-18T15:45:38",
     "has_everything_gifts_to_skip": "2026-12-18T20:09:05",
-    "gift_of_week_hand_warmer": "2026-12-19T15:45:01"
+    "gift_of_week_hand_warmer": "2026-12-19T15:45:01",
+    "has_everything_check_phone": "2026-12-19T20:06:04"
   },
   "yt_ids": {
     "immersion_vs_countertop_blender": "kuqbQScyqzo",
@@ -522,7 +528,8 @@
     "record_player_tracking_force": "8VZyvCuUhLs",
     "has_everything_rebuy_fixes": "CUJpZVFealY",
     "has_everything_gifts_to_skip": "hkL0tZEq4uM",
-    "gift_of_week_hand_warmer": "_nlXHQ5uUKI"
+    "gift_of_week_hand_warmer": "_nlXHQ5uUKI",
+    "has_everything_check_phone": "TN_lldvyzic"
   },
   "tiktok_pending": {},
   "tiktok_buffer_ids": {
@@ -534,6 +541,7 @@
     "record_player_tracking_force": "6b2487e81944729d889d0b93",
     "has_everything_rebuy_fixes": "6b259ba3025ce1998cb6ac34",
     "has_everything_gifts_to_skip": "6b25d979f769fff1151a8d62",
-    "gift_of_week_hand_warmer": "6b26ed148853afb10be733a7"
+    "gift_of_week_hand_warmer": "6b26ed148853afb10be733a7",
+    "has_everything_check_phone": "6b272b8b544619e160d3b389"
   }
 }
