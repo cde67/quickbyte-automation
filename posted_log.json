@@ -97,7 +97,8 @@
     "has_everything_gifts_to_skip",
     "gift_of_week_hand_warmer",
     "has_everything_check_phone",
-    "last_minute_store_pickup"
+    "last_minute_store_pickup",
+    "new_phone_before_wipe"
   ],
   "ig_posted": [
     "mechanical_keyboard_budget",
@@ -188,7 +189,8 @@
     "has_everything_rebuy_fixes",
     "has_everything_gifts_to_skip",
     "gift_of_week_hand_warmer",
-    "last_minute_store_pickup"
+    "last_minute_store_pickup",
+    "new_phone_before_wipe"
   ],
   "tiktok_exported": [
     "mechanical_keyboard_budget",
@@ -280,7 +282,8 @@
     "has_everything_gifts_to_skip",
     "gift_of_week_hand_warmer",
     "has_everything_check_phone",
-    "last_minute_store_pickup"
+    "last_minute_store_pickup",
+    "new_phone_before_wipe"
   ],
   "tiktok_posted": [
     "usb_c_lightning_why",
@@ -372,7 +375,8 @@
     "has_everything_gifts_to_skip",
     "gift_of_week_hand_warmer",
     "has_everything_check_phone",
-    "last_minute_store_pickup"
+    "last_minute_store_pickup",
+    "new_phone_before_wipe"
   ],
   "posted_dates": {
     "tech_gifts_under_30": "2026-10-19",
@@ -459,7 +463,8 @@
     "has_everything_gifts_to_skip": "2026-12-18",
     "gift_of_week_hand_warmer": "2026-12-19",
     "has_everything_check_phone": "2026-12-19",
-    "last_minute_store_pickup": "2026-12-26"
+    "last_minute_store_pickup": "2026-12-26",
+    "new_phone_before_wipe": "2026-12-26"
   },
   "yt_comments": {
     "turkey_probe_thermometer": "Ugw2ztf1EaM-IZcu5lt4AaABAg",
@@ -511,7 +516,8 @@
     "has_everything_rebuy_fixes": "18373950256245158",
     "has_everything_gifts_to_skip": "17999304539845423",
     "gift_of_week_hand_warmer": "18031597031931996",
-    "last_minute_store_pickup": "18087706655348589"
+    "last_minute_store_pickup": "18087706655348589",
+    "new_phone_before_wipe": "18092975333287678"
   },
   "posted_at": {
     "immersion_vs_countertop_blender": "2026-12-14T23:25:31",
@@ -524,7 +530,8 @@
     "has_everything_gifts_to_skip": "2026-12-18T20:09:05",
     "gift_of_week_hand_warmer": "2026-12-19T15:45:01",
     "has_everything_check_phone": "2026-12-19T20:06:04",
-    "last_minute_store_pickup": "2026-12-26T17:41:26"
+    "last_minute_store_pickup": "2026-12-26T17:41:26",
+    "new_phone_before_wipe": "2026-12-26T22:33:42"
   },
   "yt_ids": {
     "immersion_vs_countertop_blender": "kuqbQScyqzo",
@@ -537,7 +544,8 @@
     "has_everything_gifts_to_skip": "hkL0tZEq4uM",
     "gift_of_week_hand_warmer": "_nlXHQ5uUKI",
     "has_everything_check_phone": "TN_lldvyzic",
-    "last_minute_store_pickup": "icV-taROzF4"
+    "last_minute_store_pickup": "icV-taROzF4",
+    "new_phone_before_wipe": "YTW9ywlD0kE"
   },
   "tiktok_pending": {},
   "tiktok_buffer_ids": {
@@ -551,6 +559,7 @@
     "has_everything_gifts_to_skip": "6b25d979f769fff1151a8d62",
     "gift_of_week_hand_warmer": "6b26ed148853afb10be733a7",
     "has_everything_check_phone": "6b272b8b544619e160d3b389",
-    "last_minute_store_pickup": "6b3042c23c62c36970d3551b"
+    "last_minute_store_pickup": "6b3042c23c62c36970d3551b",
+    "new_phone_before_wipe": "6b30874008ffecf39ec0e923"
   }
 }
