@@ -3646,12 +3646,12 @@ SCRIPTS = [
          'title': 'New air fryer smells like plastic? Run it empty for 10 minutes first',
          'hook_text': 'New air fryer? Run it empty',
          'hook_emph': 'empty',
-         'script': 'A new air fryer often smells like plastic the first time, and most manuals say to run it empty '
-                   'for about ten minutes before you cook. Pull out the stickers and packing pieces first, including '
-                   'any cardboard under the basket. Wash the basket and tray in warm soapy water, dry them, then run '
-                   'it hot and empty with a window open. The smell is coating residue burning off, and it should '
-                   'fade after one or two runs. Skip aerosol cooking sprays, since they can wear down the nonstick '
-                   'coating over time. So before the first batch of fries, remember that',
+         'script': ('A new air fryer often smells like plastic the first time, and most manuals say to run it empty for '
+               'about ten minutes before you cook. Pull out the stickers and packing pieces first, including any '
+               'cardboard under the basket. Wash the basket and tray in warm soapy water, dry them, then run it hot '
+               'and empty with a window open. The smell is coating residue burning off, and it should fade after one'
+               ' or two runs. Skip aerosol cooking sprays, since they can wear down the nonstick coating over time. '
+               "If yours smells odd on day one, don't send it back:"),
          'footage_queries': ['kitchen countertop appliances',
                              'unboxing box on kitchen counter',
                              'washing dishes in sink',
@@ -3680,12 +3680,12 @@ SCRIPTS = [
          'title': 'New laptop? 3 settings to change before you install anything',
          'hook_text': 'New laptop: 3 settings first',
          'hook_emph': '3',
-         'script': "Three settings on a new laptop make a bigger difference than any app you'll install. First, run "
-                   'every update, because new laptops often ship months behind, and the first round can take an '
-                   'hour. Second, turn on the battery charge limit if it has one. Macs have Optimized Charging, and '
-                   'many Windows laptops from Lenovo, Asus and Dell can cap charging around eighty percent in their '
-                   "own app, which helps when it's plugged in all day. Third, set up a backup now: Time Machine on a "
-                   'Mac, or OneDrive or File History on Windows. So on day one, remember that',
+         'script': ("Three settings on a new laptop make a bigger difference than any app you'll install. First, run "
+               'every update, because new laptops often ship months behind, and the first round can take an hour. '
+               'Second, turn on the battery charge limit if it has one. Macs have Optimized Charging, and many '
+               'Windows laptops from Lenovo, Asus and Dell can cap charging around eighty percent in their own app, '
+               "which helps when it's plugged in all day. Third, set up a backup now: Time Machine on a Mac, or "
+               'OneDrive or File History on Windows. Do all three before you download a single app:'),
          'footage_queries': ['unboxing new laptop',
                              'laptop screen loading',
                              'laptop plugged in charging on desk',
@@ -3745,7 +3745,7 @@ SCRIPTS = [
                '2010 or earlier have likely lost support. Find the model number on the label, then search it '
                'with the words end of life. Still supported? Install the latest firmware and turn off remote '
                "management. If it isn't, replace it. Everything in your house goes online through that box, so",
-     'footage_queries': ['wifi router closeup', 'fiber optic lights', 'person typing on laptop', 'laptop on couch at home', 'working on laptop at home', 'person using phone on couch'],
+     'footage_queries': ['wifi router on desk', 'wifi router closeup', 'fiber optic lights', 'person typing on laptop', 'laptop on couch at home', 'working on laptop at home', 'person using phone on couch'],
      'captions': [],
      'graphics': [{'type': 'specs',
                    'at': 'FBI',
@@ -3780,12 +3780,12 @@ SCRIPTS = [
      'hook_text': 'New TV? One setting first',
      'post_from': '2026-12-26',
      'question': 'Did you get a new TV this year?',
-     'script': "Most new TVs ship with motion smoothing turned on, and it's why movies can look like a cheap soap opera. "
-               'The TV invents extra frames between the real ones, which helps sports but makes film look sped up and '
-               'plastic. Every brand hides it under its own name: Samsung calls it Picture Clarity or Auto Motion Plus, LG '
-               'uses TruMotion, and Sony uses Motionflow. The fast route is Filmmaker Mode, a picture preset on many newer '
-               "TVs that turns it off in one step. Keep it for sports if you like it. And if tonight's movie looks "
-               'strangely smooth, remember that',
+     'script': ("Most new TVs ship with motion smoothing turned on, and it's why movies can look like a cheap soap "
+               'opera. The TV invents extra frames between the real ones, which helps sports but makes film look '
+               'sped up and plastic. Every brand hides it under its own name: Samsung calls it Picture Clarity or '
+               'Auto Motion Plus, LG uses TruMotion, and Sony uses Motionflow. The fast route is Filmmaker Mode, a '
+               'picture preset on many newer TVs that turns it off in one step. Keep it for sports if you like it. '
+               "And if tonight's movie looks strangely smooth, nothing's broken. It's just that"),
      'series': 'Settings worth changing',
      'slug': 'new_tv_motion_smoothing',
      'tags': ['new tv settings', 'turn off motion smoothing', 'soap opera effect', 'filmmaker mode'],
@@ -3899,12 +3899,12 @@ SCRIPTS = [
          'title': 'Got a Kindle? Free library books are the first thing to set up',
          'hook_text': 'Kindle? Free library books',
          'hook_emph': 'Free',
-         'script': 'A new Kindle can borrow free ebooks from your local library, and most people never set it up. '
-                   'Get the Libby app, add your library card, and borrow a book. In the US, most titles show a Read '
-                   'with Kindle option, which sends the loan to your Kindle through Amazon. Popular books have '
-                   "waitlists, so place holds on a few at once. Next, find your Send to Kindle email in Amazon's "
-                   'device settings, so you can email documents to it. And if it shows lock screen ads, removing '
-                   'them later costs about twenty bucks. So before you buy your first ebook, remember that',
+         'script': ('A new Kindle can borrow free ebooks from your local library, and most people never set it up. Get '
+               'the Libby app, add your library card, and borrow a book. In the US, most titles show a Read with '
+               'Kindle option, which sends the loan to your Kindle through Amazon. Popular books have waitlists, so '
+               "place holds on a few at once. Next, find your Send to Kindle email in Amazon's device settings, so "
+               'you can email documents to it. And if it shows lock screen ads, removing them later costs about '
+               'twenty bucks. So find your library card before you pay for an ebook, since'),
          'footage_queries': ['reading ebook reader',
                              'library bookshelves',
                              'person reading on couch',
@@ -3932,12 +3932,12 @@ SCRIPTS = [
          'title': 'New earbuds sound thin? Run the fit test before you return them',
          'hook_text': 'New earbuds? Check the tips',
          'hook_emph': 'tips',
-         'script': 'A lot of new earbuds that sound thin or let in noise just have the wrong ear tip size. The '
-                   "medium tips come installed, and they don't fit everyone. AirPods Pro have an Ear Tip Fit Test in "
-                   "their settings, and the Samsung and Sony apps have a similar fit check. Try each size, and it's "
-                   'normal to need a different size in each ear. Then update the firmware in the companion app, '
-                   'because updates often improve noise cancelling and the connection. A good seal is where most of '
-                   'the bass comes from. So before you blame the earbuds, remember that',
+         'script': ('A lot of new earbuds that sound thin or let in noise just have the wrong ear tip size. The medium '
+               "tips come installed, and they don't fit everyone. AirPods Pro have an Ear Tip Fit Test in their "
+               "settings, and the Samsung and Sony apps have a similar fit check. Try each size, and it's normal to "
+               'need a different size in each ear. Then update the firmware in the companion app, because updates '
+               'often improve noise cancelling and the connection. A good seal is where most of the bass comes from.'
+               ' So try every tip in the box before you give up on them:'),
          'footage_queries': ['wireless earbuds closeup',
                              'person putting in earbuds',
                              'earbuds charging case open',
@@ -3959,12 +3959,12 @@ SCRIPTS = [
              'title': 'Phone trade-in deals: $800 in bill credits vs cash up front',
              'hook_text': '$800 trade-in? Read the terms',
              'hook_emph': '$800',
-             'script': "An eight-hundred-dollar trade-in offer from a carrier usually isn't eight hundred dollars up "
-                       'front. Most carrier deals pay it as monthly bill credits over twenty-four to thirty-six months, '
-                       'and if you switch carriers or pay off the phone early, the remaining credits often stop. Many '
-                       "also require a specific plan. A cash buyer or the phone maker's own trade-in pays less on paper, "
-                       'but it pays once, with no strings. So compare the two by asking one thing: what do I get if I '
-                       'leave in a year? Before you hand over your old phone this season, remember that',
+             'script': ("An eight-hundred-dollar trade-in offer from a carrier usually isn't eight hundred dollars up front. "
+               'Most carrier deals pay it as monthly bill credits over twenty-four to thirty-six months, and if you '
+               'switch carriers or pay off the phone early, the remaining credits often stop. Many also require a '
+               "specific plan. A cash buyer or the phone maker's own trade-in pays less on paper, but it pays once, "
+               'with no strings. So compare the two by asking one thing: what do I get if I leave in a year? Ask '
+               'that before you hand over your old phone, since'),
              'footage_queries': ['smartphone in hand',
                                  'phone store',
                                  'new phone unboxing',
@@ -3981,7 +3981,7 @@ SCRIPTS = [
              'tags': ['phone trade in deal', 'carrier trade in credit', 'trade in iphone'],
              'question': 'Did you trade in your last phone or sell it?'},
     {'captions': [],
-     'footage_queries': ['iphone on table closeup',
+     'footage_queries': ['holding iphone close up', 'iphone on table closeup',
                          'unboxing new phone',
                          'phone battery settings screen',
                          'macbook on desk',
@@ -4127,13 +4127,13 @@ SCRIPTS = [
              'title': "Headphone battery: '60 hours' is usually with noise cancelling off",
              'hook_text': '60 hours? Not with ANC',
              'hook_emph': 'ANC',
-             'script': 'Headphone battery numbers on the box are usually measured with noise cancelling switched off. '
-                       "One popular Soundcore pair is rated for sixty hours, but forty with noise cancelling on. Sony's "
-                       'XM5 drops from forty to thirty. Noise cancelling runs microphones and processing the whole time, '
-                       'and that costs power. So find the smaller number in the specs, the one for noise cancelling on. '
-                       "That's what you'll actually get on a flight or a commute, and thirty hours is plenty for most "
-                       'people. Check for fast charging too, where a few minutes plugged in adds hours. So before you '
-                       'compare battery claims, remember that',
+             'script': ('Headphone battery numbers on the box are usually measured with noise cancelling switched off. One '
+               "popular Soundcore pair is rated for sixty hours, but forty with noise cancelling on. Sony's XM5 "
+               'drops from forty to thirty. Noise cancelling runs microphones and processing the whole time, and '
+               "that costs power. So find the smaller number in the specs, the one for noise cancelling on. That's "
+               "what you'll actually get on a flight or a commute, and thirty hours is plenty for most people. Check"
+               ' for fast charging too, where a few minutes plugged in adds hours. So when two boxes claim the same '
+               'hours, read the fine print:'),
              'footage_queries': ['over ear headphones closeup',
                                  'man wearing headphones on train',
                                  'airplane passenger with headphones',
@@ -4181,12 +4181,12 @@ SCRIPTS = [
      'hook_pattern': 'price_vs',
      'hook_text': '20W vs 65W charger',
      'question': 'How many charger bricks are in your bag right now?',
-     'script': "A sixty-five watt charger won't overload a phone that only takes twenty, because USB-C Power Delivery lets "
-               'the phone ask for what it can handle. So one bigger charger can replace the phone brick, the tablet brick '
-               'and often the laptop brick. Most thin laptops charge fine on sixty-five watts, while phones take about '
-               'twenty to forty-five. The catch is two ports: plug in two devices and the sixty-five usually splits, so '
-               'the laptop charges slower while the phone is on. Check the split chart in the listing. Before you buy '
-               'another little brick, remember that',
+     'script': ("A sixty-five watt charger won't overload a phone that only takes twenty, because USB-C Power "
+               'Delivery lets the phone ask for what it can handle. So one bigger charger can replace the phone '
+               'brick, the tablet brick and often the laptop brick. Most thin laptops charge fine on sixty-five '
+               'watts, while phones take about twenty to forty-five. The catch is two ports: plug in two devices and'
+               ' the sixty-five usually splits, so the laptop charges slower while the phone is on. Check the split '
+               'chart in the listing. One good charger can replace a drawer of little bricks, and'),
      'series': 'Charging, decoded',
      'slug': 'one_65w_charger_for_all',
      'tags': ['65w charger for phone', 'is a bigger charger safe', 'usb c charger', 'laptop and phone charger'],
@@ -4198,13 +4198,13 @@ SCRIPTS = [
              'title': '$25 vs $150 rice cooker: what fuzzy logic actually does',
              'hook_text': '$25 vs $150 rice cooker',
              'hook_emph': '$150',
-             'script': 'A twenty-five-buck rice cooker makes good white rice, because it simply switches to warm once '
-                       'the water is absorbed. The pricier models use a chip, often called fuzzy logic, to adjust heat '
-                       'as they cook. That helps with brown rice, sushi rice and porridge, and keeps rice from drying '
-                       'out on warm for hours. Some top models heat with induction, warming the whole pot instead of '
-                       'just the bottom. So it comes down to what they cook. White rice a few times a week: the basic '
-                       "one is fine. Brown rice, or rice held warm all evening: that's what the extra buys. Before you "
-                       'pick, remember that',
+             'script': ('A twenty-five-buck rice cooker makes good white rice, because it simply switches to warm once the '
+               'water is absorbed. The pricier models use a chip, often called fuzzy logic, to adjust heat as they '
+               'cook. That helps with brown rice, sushi rice and porridge, and keeps rice from drying out on warm '
+               'for hours. Some top models heat with induction, warming the whole pot instead of just the bottom. So'
+               ' it comes down to what they cook. White rice a few times a week: the basic one is fine. Brown rice, '
+               "or rice held warm all evening: that's what the extra buys. If white rice is most of what you make, "
+               'save your money:'),
              'footage_queries': ['bowl of rice steaming', 'cooking rice', 'rice cooker', 'brown rice bowl', 'sushi rolling', 'steamed rice spoon', 'cooking dinner in kitchen', 'family dinner table'],
              'captions': [],
              'graphics': [{'type': 'versus',
@@ -4318,12 +4318,12 @@ SCRIPTS = [
              'title': '6 vs 8 quart Instant Pot: count who you cook for first',
              'hook_text': '6 or 8 quart? Count people',
              'hook_emph': '8 quart',
-             'script': 'A six-quart pressure cooker handles most families of up to about six people, and the eight-quart '
-                       'mostly earns its space when you batch cook. The bigger pot takes longer to come up to pressure, '
-                       'and it needs more liquid to reach its minimum line, so small meals for two get less convenient. '
-                       'The eight-quart does fit a whole chicken or a big pot of stock more easily. So the question is '
-                       'simple: how many people do you usually cook for, and do you freeze leftovers? Both sizes go on '
-                       'sale often, so before you grab the bigger box, remember that',
+             'script': ('A six-quart pressure cooker handles most families of up to about six people, and the eight-quart '
+               'mostly earns its space when you batch cook. The bigger pot takes longer to come up to pressure, and '
+               'it needs more liquid to reach its minimum line, so small meals for two get less convenient. The '
+               'eight-quart does fit a whole chicken or a big pot of stock more easily. So the question is simple: '
+               'how many people do you usually cook for, and do you freeze leftovers? Both sizes go on sale often, '
+               "so don't let the discount pick for you:"),
              'footage_queries': ['electric pressure cooker',
                                  'cooking stew in pot',
                                  'family dinner table',
@@ -4385,7 +4385,12 @@ SCRIPTS = [
                 'title': '$30 vs $60 Qi2 charger: 25W only helps on newer iPhones',
                 'hook_text': '$30 vs $60 Qi2 charger',
                 'hook_emph': '$60',
-                'script': "A sixty-dollar Qi2 charger rated at twenty-five watts only beats the thirty-dollar one if the iPhone can take the extra power. The iPhone 16 models got the faster wireless charging with the iOS 26 update, except the 16e, which has no MagSafe, and newer iPhones generally support it too. Older iPhones top out at fifteen watts or less, so the pricier charger fills them at the same speed. Look for twenty-five watts on the box, then check the phone's model in Settings, General, About. So before you pay double, remember that",
+                'script': ('A sixty-dollar Qi2 charger rated at twenty-five watts only beats the thirty-dollar one if the iPhone'
+               ' can take the extra power. The iPhone 16 models got the faster wireless charging with the iOS 26 '
+               'update, except the 16e, which has no MagSafe, and newer iPhones generally support it too. Older '
+               'iPhones top out at fifteen watts or less, so the pricier charger fills them at the same speed. Look '
+               "for twenty-five watts on the box, then check the phone's model in Settings, General, About. If yours"
+               " can't take it, the cheaper one is plenty, since"),
                 'footage_queries': [   'phone wireless charging',
                                        'phone on charging pad',
                                        'phone battery charging screen',
@@ -4493,8 +4498,7 @@ SCRIPTS = [
                           'Cellular, Cellular Data Options, Voice and Data, and pick 5G Auto. On Android, open your '
                           'network settings, find preferred network type, and choose LTE if 5G is spotty where you '
                           'live. Try it for a week and watch your battery screen, because',
-                'footage_queries': [   'phone battery',
-                                       'low battery phone screen',
+                'footage_queries': ['low battery phone screen',
                                        'phone signal bars city',
                                        'person using phone on street',
                                        'texting on phone',
@@ -4536,7 +4540,7 @@ SCRIPTS = [
                           "many phones you can circle anything on screen to search it. It's the fastest way to find "
                           "where to buy something you saw, or to translate a sign. So next time you can't find the "
                           'right words,',
-                'footage_queries': [   'phone camera',
+                'footage_queries': ['taking photo with smartphone',    'phone camera',
                                        'phone camera scanning object',
                                        'person taking photo of plant',
                                        'landmark tourist photo',

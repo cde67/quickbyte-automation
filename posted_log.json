@@ -100,7 +100,8 @@
     "last_minute_store_pickup",
     "new_phone_before_wipe",
     "new_phone_theft_settings",
-    "old_iphone_trade_in_checks"
+    "old_iphone_trade_in_checks",
+    "old_apple_watch_unpair"
   ],
   "ig_posted": [
     "mechanical_keyboard_budget",
@@ -194,7 +195,8 @@
     "last_minute_store_pickup",
     "new_phone_before_wipe",
     "new_phone_theft_settings",
-    "old_iphone_trade_in_checks"
+    "old_iphone_trade_in_checks",
+    "old_apple_watch_unpair"
   ],
   "tiktok_exported": [
     "mechanical_keyboard_budget",
@@ -289,7 +291,8 @@
     "last_minute_store_pickup",
     "new_phone_before_wipe",
     "new_phone_theft_settings",
-    "old_iphone_trade_in_checks"
+    "old_iphone_trade_in_checks",
+    "old_apple_watch_unpair"
   ],
   "tiktok_posted": [
     "usb_c_lightning_why",
@@ -384,7 +387,8 @@
     "last_minute_store_pickup",
     "new_phone_before_wipe",
     "new_phone_theft_settings",
-    "old_iphone_trade_in_checks"
+    "old_iphone_trade_in_checks",
+    "old_apple_watch_unpair"
   ],
   "posted_dates": {
     "tech_gifts_under_30": "2026-10-19",
@@ -474,7 +478,8 @@
     "last_minute_store_pickup": "2026-12-26",
     "new_phone_before_wipe": "2026-12-26",
     "new_phone_theft_settings": "2026-12-27",
-    "old_iphone_trade_in_checks": "2026-12-27"
+    "old_iphone_trade_in_checks": "2026-12-27",
+    "old_apple_watch_unpair": "2026-12-28"
   },
   "yt_comments": {
     "turkey_probe_thermometer": "Ugw2ztf1EaM-IZcu5lt4AaABAg",
@@ -529,7 +534,8 @@
     "last_minute_store_pickup": "18087706655348589",
     "new_phone_before_wipe": "18092975333287678",
     "new_phone_theft_settings": "17919125022565449",
-    "old_iphone_trade_in_checks": "18154985098672031"
+    "old_iphone_trade_in_checks": "18154985098672031",
+    "old_apple_watch_unpair": "18002641779337081"
   },
   "posted_at": {
     "immersion_vs_countertop_blender": "2026-12-14T23:25:31",
@@ -545,7 +551,8 @@
     "last_minute_store_pickup": "2026-12-26T17:41:26",
     "new_phone_before_wipe": "2026-12-26T22:33:42",
     "new_phone_theft_settings": "2026-12-27T15:36:26",
-    "old_iphone_trade_in_checks": "2026-12-27T20:06:46"
+    "old_iphone_trade_in_checks": "2026-12-27T20:06:46",
+    "old_apple_watch_unpair": "2026-12-28T15:36:43"
   },
   "yt_ids": {
     "immersion_vs_countertop_blender": "kuqbQScyqzo",
@@ -561,7 +568,8 @@
     "last_minute_store_pickup": "icV-taROzF4",
     "new_phone_before_wipe": "YTW9ywlD0kE",
     "new_phone_theft_settings": "t9OUf9MYAi4",
-    "old_iphone_trade_in_checks": "_8KBly0R6QY"
+    "old_iphone_trade_in_checks": "_8KBly0R6QY",
+    "old_apple_watch_unpair": "Vb4LPPCPJQU"
   },
   "tiktok_pending": {},
   "tiktok_buffer_ids": {
@@ -578,6 +586,7 @@
     "last_minute_store_pickup": "6b3042c23c62c36970d3551b",
     "new_phone_before_wipe": "6b30874008ffecf39ec0e923",
     "new_phone_theft_settings": "6b317712ff2c8162da8a29cf",
-    "old_iphone_trade_in_checks": "6b31b65231208f43e1c7fd4c"
+    "old_iphone_trade_in_checks": "6b31b65231208f43e1c7fd4c",
+    "old_apple_watch_unpair": "6b32c8c4b3ada3398686210d"
   }
 }
