@@ -3572,6 +3572,44 @@ SCRIPTS = [
               'sell old apple watch',
               'reset apple watch for new owner'],
      'question': "Who's getting your old watch?"},
+    {
+        "slug": "old_iphone_photo_delete_sync",
+        "series": "New gadget setup",
+        "format": "common_mistake",
+        "hook_pattern": "dont_until",
+        "title": "Trading in an old iPhone? Don't delete your photos first",
+        "hook_text": "Don't delete those photos yet",
+        "hook_emph": "Don't",
+        "script": (
+            "Don't delete the photos on your old iPhone before you trade it in, because they can vanish from your new phone too. "
+            "With iCloud Photos on, both phones share one library, so deleting a photo on one deletes it on both. "
+            "Contacts and calendars synced with iCloud work the same way. "
+            "Instead, check that everything shows up on the new phone, then use Erase All Content and Settings on the old one. "
+            "That clears the phone and leaves iCloud alone. "
+            "Already deleted some? Open Recently Deleted in Photos, because you have thirty days to get them back. "
+            "So when you're cleaning out that old phone,"
+        ),
+        "footage_queries": [
+            "scrolling photos on phone",
+            "two smartphones on table",
+            "photo gallery smartphone",
+            "person using iphone at table",
+            "smartphone settings screen",
+            "looking at photos on phone",
+            "old iphone on table",
+        ],
+        "captions": [],
+        "graphics": [
+            {"type": "checklist", "at": "library", "title": "Delete one, lose both", "style": "avoid",
+             "items": ["Photos", "Contacts", "Calendars"],
+             "reveal_at": ["library", "Contacts", "calendars"]},
+            {"type": "versus", "at": "Erase", "left": ["Delete photos", "gone on both"],
+             "right": ["Erase the phone", "iCloud stays"], "winner": "right", "dur": 4.5},
+        ],
+        "hashtags": ["iphone", "tradein", "techtips"],
+        "tags": ["trade in old iphone", "delete photos from old iphone", "does deleting photos delete from icloud", "erase iphone before trade in"],
+        "question": "Have you ever lost photos while switching phones?",
+    },
     {'captions': [],
      'footage_queries': ['gift card in hand',
                          'christmas gift opening',
