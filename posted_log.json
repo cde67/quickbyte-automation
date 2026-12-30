@@ -103,7 +103,8 @@
     "old_iphone_trade_in_checks",
     "old_apple_watch_unpair",
     "old_iphone_photo_delete_sync",
-    "gift_card_load_it_now"
+    "gift_card_load_it_now",
+    "used_apple_watch_lock_check"
   ],
   "ig_posted": [
     "mechanical_keyboard_budget",
@@ -200,7 +201,8 @@
     "old_iphone_trade_in_checks",
     "old_apple_watch_unpair",
     "old_iphone_photo_delete_sync",
-    "gift_card_load_it_now"
+    "gift_card_load_it_now",
+    "used_apple_watch_lock_check"
   ],
   "tiktok_exported": [
     "mechanical_keyboard_budget",
@@ -298,7 +300,8 @@
     "old_iphone_trade_in_checks",
     "old_apple_watch_unpair",
     "old_iphone_photo_delete_sync",
-    "gift_card_load_it_now"
+    "gift_card_load_it_now",
+    "used_apple_watch_lock_check"
   ],
   "tiktok_posted": [
     "usb_c_lightning_why",
@@ -396,7 +399,8 @@
     "old_iphone_trade_in_checks",
     "old_apple_watch_unpair",
     "old_iphone_photo_delete_sync",
-    "gift_card_load_it_now"
+    "gift_card_load_it_now",
+    "used_apple_watch_lock_check"
   ],
   "posted_dates": {
     "tech_gifts_under_30": "2026-10-19",
@@ -489,7 +493,8 @@
     "old_iphone_trade_in_checks": "2026-12-27",
     "old_apple_watch_unpair": "2026-12-28",
     "old_iphone_photo_delete_sync": "2026-12-28",
-    "gift_card_load_it_now": "2026-12-29"
+    "gift_card_load_it_now": "2026-12-29",
+    "used_apple_watch_lock_check": "2026-12-29"
   },
   "yt_comments": {
     "turkey_probe_thermometer": "Ugw2ztf1EaM-IZcu5lt4AaABAg",
@@ -547,7 +552,8 @@
     "old_iphone_trade_in_checks": "18154985098672031",
     "old_apple_watch_unpair": "18002641779337081",
     "old_iphone_photo_delete_sync": "18165090685509828",
-    "gift_card_load_it_now": "18135515632879031"
+    "gift_card_load_it_now": "18135515632879031",
+    "used_apple_watch_lock_check": "17974858158204013"
   },
   "posted_at": {
     "immersion_vs_countertop_blender": "2026-12-14T23:25:31",
@@ -566,7 +572,8 @@
     "old_iphone_trade_in_checks": "2026-12-27T20:06:46",
     "old_apple_watch_unpair": "2026-12-28T15:36:43",
     "old_iphone_photo_delete_sync": "2026-12-28T20:09:35",
-    "gift_card_load_it_now": "2026-12-29T15:51:22"
+    "gift_card_load_it_now": "2026-12-29T15:51:22",
+    "used_apple_watch_lock_check": "2026-12-29T20:09:23"
   },
   "yt_ids": {
     "immersion_vs_countertop_blender": "kuqbQScyqzo",
@@ -585,7 +592,8 @@
     "old_iphone_trade_in_checks": "_8KBly0R6QY",
     "old_apple_watch_unpair": "Vb4LPPCPJQU",
     "old_iphone_photo_delete_sync": "egAKqKb8Pto",
-    "gift_card_load_it_now": "gtDUy0k1Au8"
+    "gift_card_load_it_now": "gtDUy0k1Au8",
+    "used_apple_watch_lock_check": "9AGRwgBYBNU"
   },
   "tiktok_pending": {},
   "tiktok_buffer_ids": {
@@ -605,6 +613,7 @@
     "old_iphone_trade_in_checks": "6b31b65231208f43e1c7fd4c",
     "old_apple_watch_unpair": "6b32c8c4b3ada3398686210d",
     "old_iphone_photo_delete_sync": "6b33087d5a6ad1030a0f0876",
-    "gift_card_load_it_now": "6b341d7583506ddaddebbce2"
+    "gift_card_load_it_now": "6b341d7583506ddaddebbce2",
+    "used_apple_watch_lock_check": "6b3459f2816c717eb7662911"
   }
 }

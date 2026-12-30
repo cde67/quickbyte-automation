@@ -3610,6 +3610,37 @@ SCRIPTS = [
         "tags": ["trade in old iphone", "delete photos from old iphone", "does deleting photos delete from icloud", "erase iphone before trade in"],
         "question": "Have you ever lost photos while switching phones?",
     },
+    {
+        "slug": "used_apple_watch_lock_check",
+        "series": "Before you buy",
+        "format": "before_you_buy",
+        "hook_pattern": "dont_until",
+        "title": "Don't buy a used Apple Watch until you check this lock",
+        "hook_text": "Used watch? Pair it first",
+        "hook_emph": "Pair it first",
+        "script": (
+            "Don't buy a used Apple Watch until you start pairing it with your iPhone, because a locked one "
+            "is no use to you. If setup asks for the previous owner's password, Activation Lock is still on, "
+            "and a reset won't clear it. If you see a passcode screen, it hasn't been erased yet. "
+            "The seller can fix both from any browser. They sign in to Find Devices on iCloud, erase the watch, "
+            "then remove it from their account. Buying online? Pick a seller who takes returns, and pair it "
+            "the day it arrives. So even if the price looks great,"
+        ),
+        "footage_queries": ["smartwatch on desk", "apple watch closeup", "person using smartphone",
+                            "person typing on laptop", "opening small package"],
+        "captions": [],
+        "graphics": [
+            {"type": "versus", "at": "previous", "left": ["Locked", "asks for password"],
+             "right": ["Unlocked", "pairs normally"], "winner": "right", "dur": 5},
+            {"type": "checklist", "at": "seller", "title": "The seller can fix it",
+             "items": ["Sign in to iCloud", "Erase the watch", "Remove it from account"],
+             "reveal_at": ["sign", "erase", "account"]},
+        ],
+        "hashtags": ["applewatch", "buyingused", "techtips"],
+        "tags": ["buying used apple watch", "used apple watch activation lock", "check apple watch activation lock",
+                 "second hand apple watch"],
+        "question": "Would you buy a used smartwatch?",
+    },
     {'captions': [],
      'footage_queries': ['gift card in hand',
                          'christmas gift opening',
