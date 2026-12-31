@@ -3707,6 +3707,37 @@ SCRIPTS = [
              'hashtags': ['shoppingtips', 'amazon', 'returns'],
              'tags': ['amazon return policy', 'amazon holiday return policy', 'return a gift amazon', 'amazon return deadline'],
              'question': 'Do you return gifts you won\'t use, or keep them?'},
+    {
+        "slug": "used_apple_watch_battery_health",
+        "series": "Before you buy",
+        "format": "before_you_buy",
+        "hook_pattern": "dont_until",
+        "title": "Used Apple Watch: don't pay until you see the battery number",
+        "hook_text": "Used watch? See the battery",
+        "hook_emph": "battery",
+        "script": (
+            "Don't pay for a used Apple Watch until you see its maximum capacity, the number that shows how worn "
+            "the battery is. On the watch, open Settings, tap Battery, then Battery Health, and scroll down. "
+            "A new battery starts at 100 percent. Under 80 is where AppleCare would replace it for free, but "
+            "without that plan, the bill is yours. Buying online? Ask the seller for a photo of that screen before "
+            "you send any money. If the number is low, ask for a lower price or keep looking. So once you've made "
+            "sure the watch isn't locked,"
+        ),
+        "footage_queries": ["smartwatch screen", "smartwatch closeup", "smartwatch and phone",
+                            "person using smartphone", "person typing on phone", "person texting on phone"],
+        "captions": [],
+        "graphics": [
+            {"type": "checklist", "at": "Settings", "title": "On the watch",
+             "items": ["Open Settings", "Battery Health", "Scroll to the number"],
+             "reveal_at": ["Settings", "Health", "scroll"]},
+            {"type": "versus", "at": "Under", "left": ["80% or more", "less worn"],
+             "right": ["Under 80%", "plan for a new battery"], "winner": "left", "dur": 5},
+        ],
+        "hashtags": ["applewatch", "buyingused", "techtips"],
+        "tags": ["used apple watch battery health", "buying used apple watch", "apple watch maximum capacity",
+                 "second hand apple watch"],
+        "question": "What battery number would make you walk away?",
+    },
     {'slug': 'air_fryer_first_use',
          'series': 'Kitchen tech, decoded',
          'format': 'quick_tip',
