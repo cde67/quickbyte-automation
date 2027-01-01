@@ -107,7 +107,8 @@
     "used_apple_watch_lock_check",
     "holiday_return_window",
     "used_apple_watch_battery_health",
-    "air_fryer_first_use"
+    "air_fryer_first_use",
+    "marketplace_code_scam"
   ],
   "ig_posted": [
     "mechanical_keyboard_budget",
@@ -208,7 +209,8 @@
     "used_apple_watch_lock_check",
     "holiday_return_window",
     "used_apple_watch_battery_health",
-    "air_fryer_first_use"
+    "air_fryer_first_use",
+    "marketplace_code_scam"
   ],
   "tiktok_exported": [
     "mechanical_keyboard_budget",
@@ -310,7 +312,8 @@
     "used_apple_watch_lock_check",
     "holiday_return_window",
     "used_apple_watch_battery_health",
-    "air_fryer_first_use"
+    "air_fryer_first_use",
+    "marketplace_code_scam"
   ],
   "tiktok_posted": [
     "usb_c_lightning_why",
@@ -412,7 +415,8 @@
     "used_apple_watch_lock_check",
     "holiday_return_window",
     "used_apple_watch_battery_health",
-    "air_fryer_first_use"
+    "air_fryer_first_use",
+    "marketplace_code_scam"
   ],
   "posted_dates": {
     "tech_gifts_under_30": "2026-10-19",
@@ -509,7 +513,8 @@
     "used_apple_watch_lock_check": "2026-12-29",
     "holiday_return_window": "2026-12-30",
     "used_apple_watch_battery_health": "2026-12-30",
-    "air_fryer_first_use": "2026-12-31"
+    "air_fryer_first_use": "2026-12-31",
+    "marketplace_code_scam": "2026-12-31"
   },
   "yt_comments": {
     "turkey_probe_thermometer": "Ugw2ztf1EaM-IZcu5lt4AaABAg",
@@ -571,7 +576,8 @@
     "used_apple_watch_lock_check": "17974858158204013",
     "holiday_return_window": "18125964400953919",
     "used_apple_watch_battery_health": "17950698750387986",
-    "air_fryer_first_use": "18102281159254492"
+    "air_fryer_first_use": "18102281159254492",
+    "marketplace_code_scam": "18357814903280610"
   },
   "posted_at": {
     "immersion_vs_countertop_blender": "2026-12-14T23:25:31",
@@ -594,7 +600,8 @@
     "used_apple_watch_lock_check": "2026-12-29T20:09:23",
     "holiday_return_window": "2026-12-30T15:36:17",
     "used_apple_watch_battery_health": "2026-12-30T20:09:40",
-    "air_fryer_first_use": "2026-12-31T15:36:21"
+    "air_fryer_first_use": "2026-12-31T15:36:21",
+    "marketplace_code_scam": "2026-12-31T20:10:19"
   },
   "yt_ids": {
     "immersion_vs_countertop_blender": "kuqbQScyqzo",
@@ -617,7 +624,8 @@
     "used_apple_watch_lock_check": "9AGRwgBYBNU",
     "holiday_return_window": "5elMvsL09Gg",
     "used_apple_watch_battery_health": "VXHZEBh-QeU",
-    "air_fryer_first_use": "NyQzinn-Ouk"
+    "air_fryer_first_use": "NyQzinn-Ouk",
+    "marketplace_code_scam": "mH474QKF8dU"
   },
   "tiktok_pending": {},
   "tiktok_buffer_ids": {
@@ -641,6 +649,7 @@
     "used_apple_watch_lock_check": "6b3459f2816c717eb7662911",
     "holiday_return_window": "6b356b6b897ea29066b3f50e",
     "used_apple_watch_battery_health": "6b35ab811ce30ac4b736ebf7",
-    "air_fryer_first_use": "6b36bcf2e2ea5b48367e560f"
+    "air_fryer_first_use": "6b36bcf2e2ea5b48367e560f",
+    "marketplace_code_scam": "6b36fd26e2ea5b483698236f"
   }
 }
