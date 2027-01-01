@@ -108,7 +108,8 @@
     "holiday_return_window",
     "used_apple_watch_battery_health",
     "air_fryer_first_use",
-    "marketplace_code_scam"
+    "marketplace_code_scam",
+    "hand_down_phone_signout"
   ],
   "ig_posted": [
     "mechanical_keyboard_budget",
@@ -210,7 +211,8 @@
     "holiday_return_window",
     "used_apple_watch_battery_health",
     "air_fryer_first_use",
-    "marketplace_code_scam"
+    "marketplace_code_scam",
+    "hand_down_phone_signout"
   ],
   "tiktok_exported": [
     "mechanical_keyboard_budget",
@@ -313,7 +315,8 @@
     "holiday_return_window",
     "used_apple_watch_battery_health",
     "air_fryer_first_use",
-    "marketplace_code_scam"
+    "marketplace_code_scam",
+    "hand_down_phone_signout"
   ],
   "tiktok_posted": [
     "usb_c_lightning_why",
@@ -416,7 +419,8 @@
     "holiday_return_window",
     "used_apple_watch_battery_health",
     "air_fryer_first_use",
-    "marketplace_code_scam"
+    "marketplace_code_scam",
+    "hand_down_phone_signout"
   ],
   "posted_dates": {
     "tech_gifts_under_30": "2026-10-19",
@@ -514,7 +518,8 @@
     "holiday_return_window": "2026-12-30",
     "used_apple_watch_battery_health": "2026-12-30",
     "air_fryer_first_use": "2026-12-31",
-    "marketplace_code_scam": "2026-12-31"
+    "marketplace_code_scam": "2026-12-31",
+    "hand_down_phone_signout": "2027-01-01"
   },
   "yt_comments": {
     "turkey_probe_thermometer": "Ugw2ztf1EaM-IZcu5lt4AaABAg",
@@ -577,7 +582,8 @@
     "holiday_return_window": "18125964400953919",
     "used_apple_watch_battery_health": "17950698750387986",
     "air_fryer_first_use": "18102281159254492",
-    "marketplace_code_scam": "18357814903280610"
+    "marketplace_code_scam": "18357814903280610",
+    "hand_down_phone_signout": "18477616894184253"
   },
   "posted_at": {
     "immersion_vs_countertop_blender": "2026-12-14T23:25:31",
@@ -601,7 +607,8 @@
     "holiday_return_window": "2026-12-30T15:36:17",
     "used_apple_watch_battery_health": "2026-12-30T20:09:40",
     "air_fryer_first_use": "2026-12-31T15:36:21",
-    "marketplace_code_scam": "2026-12-31T20:10:19"
+    "marketplace_code_scam": "2026-12-31T20:10:19",
+    "hand_down_phone_signout": "2027-01-01T15:36:34"
   },
   "yt_ids": {
     "immersion_vs_countertop_blender": "kuqbQScyqzo",
@@ -625,7 +632,8 @@
     "holiday_return_window": "5elMvsL09Gg",
     "used_apple_watch_battery_health": "VXHZEBh-QeU",
     "air_fryer_first_use": "NyQzinn-Ouk",
-    "marketplace_code_scam": "mH474QKF8dU"
+    "marketplace_code_scam": "mH474QKF8dU",
+    "hand_down_phone_signout": "__lp2boOivI"
   },
   "tiktok_pending": {},
   "tiktok_buffer_ids": {
@@ -650,6 +658,7 @@
     "holiday_return_window": "6b356b6b897ea29066b3f50e",
     "used_apple_watch_battery_health": "6b35ab811ce30ac4b736ebf7",
     "air_fryer_first_use": "6b36bcf2e2ea5b48367e560f",
-    "marketplace_code_scam": "6b36fd26e2ea5b483698236f"
+    "marketplace_code_scam": "6b36fd26e2ea5b483698236f",
+    "hand_down_phone_signout": "6b380e7c85d68a419c673a04"
   }
 }
